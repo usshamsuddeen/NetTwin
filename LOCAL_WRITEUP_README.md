@@ -1105,10 +1105,10 @@ python eval/run_full_test_suite.py
 ```
 
 ### Reviewer Evaluation & Audit Artifacts
-- 📄 [**Comprehensive Reviewer Artifact Audit (`REVIEWER_ARTIFACT_AUDIT.md`)**](file:///eval/results/REVIEWER_ARTIFACT_AUDIT.md): Complete evaluation dossier with Table A (30 Datasets, 418,951 recs, 97.2%/92.3%), Table B (Resilience per Attack Family), Table C (Sync Fidelity across WAN), and embedded visual screenshots.
-- 📋 [**Itemized Per-Test Execution Registry (`EACH_TEST_REPORT.md`)**](file:///eval/results/EACH_TEST_REPORT.md): Functional documentation and mathematical guarantees for all 161 test cases.
-- 📜 [**Raw Pytest Execution Log (`test_execution_report.txt`)**](file:///eval/results/test_execution_report.txt): Verifiable execution log showing `161 passed in 143.76s`.
-- 📊 [**Machine-Readable Itemized JSON (`tests_itemized_report.json`)**](file:///eval/results/tests_itemized_report.json): Structured CI/CD test metrics across all 29 modules.
+- 📄 [**Comprehensive Reviewer Artifact Audit (`REVIEWER_ARTIFACT_AUDIT.md`)**](eval/results/REVIEWER_ARTIFACT_AUDIT.md): Complete evaluation dossier with Table A (30 Datasets, 418,951 recs, 97.2%/92.3%), Table B (Resilience per Attack Family), Table C (Sync Fidelity across WAN), and embedded visual screenshots.
+- 📋 [**Itemized Per-Test Execution Registry (`EACH_TEST_REPORT.md`)**](eval/results/EACH_TEST_REPORT.md): Functional documentation and mathematical guarantees for all 161 test cases.
+- 📜 [**Raw Pytest Execution Log (`test_execution_report.txt`)**](eval/results/test_execution_report.txt): Verifiable execution log showing `161 passed in 143.76s`.
+- 📊 [**Machine-Readable Itemized JSON (`tests_itemized_report.json`)**](eval/results/tests_itemized_report.json): Structured CI/CD test metrics across all 29 modules.
 
 ### Test Coverage Breakdown (161 Tests Passed — 100% Green)
 - **`test_all_30_datasets.py`**: 18 tests verifying data streaming, empirical detection rate ($>90\%$), conformal coverage ($\ge 90\%$), metadata integrity, and era partitions across all 30 intrusion benchmarks (1998–2026).

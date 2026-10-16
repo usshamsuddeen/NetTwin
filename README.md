@@ -286,8 +286,8 @@ NetTwin is engineered for enterprise deployments spanning multiple AWS regions w
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-org/nettwin-project.git
-cd nettwin-project
+git clone https://github.com/usshamsuddeen/NetTwin.git
+cd NetTwin
 
 # 2. Create and activate virtual environment
 python -m venv .venv
